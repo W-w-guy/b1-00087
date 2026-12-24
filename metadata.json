@@ -1,0 +1,47 @@
+{
+ "code": "00087",
+ "scene": "企业官网",
+ "type": "Visual Coding 网站开发",
+ "difficulty": "困难",
+ "pid": "8366",
+ "title": "B1 Visual Coding 网站开发·企业官网·困难·#00087",
+ "topic": "一家冷链物流设备企业的官网——参数表、温区（4 类：冷冻 -25 / 冷藏 0~4 / 恒温 15 / 气调）与容积（5 档：5~200 m³）筛选、中英双语与询价表单。",
+ "topic_en": "A cold-chain equipment maker website: spec table, temperature zone (frozen/chilled/controlled/CA) and volume (5-200 m3) filters, bilingual UI and an inquiry form.",
+ "company": "冷峰冷链设备有限公司",
+ "industry": "冷链物流设备",
+ "rubric_count": 24,
+ "rubric_split": {
+  "视觉": 6,
+  "功能": 12,
+  "定量": 6
+ },
+ "func_points": [
+  "F01",
+  "F02",
+  "F03",
+  "F04",
+  "F05",
+  "F06",
+  "F07",
+  "F08",
+  "F09",
+  "F10",
+  "F11"
+ ],
+ "keywords": [
+  "冷链物流设备",
+  "冷库",
+  "冷藏箱",
+  "组合库",
+  "温区"
+ ],
+ "data_rows": 24,
+ "data_fields": [
+  "code",
+  "name",
+  "f1",
+  "f2",
+  "price_fen",
+  "on_sale"
+ ]
+}

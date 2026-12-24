@@ -1,0 +1,7 @@
+[CAUGHT ] M01 两维筛选退化成只按 f1 -> V11 必红 | reference/app.js | 2 条 FAIL: [FAIL] [AC2] V11 F01 两维筛选 行数=匹配数 | f1=冷冻(-25℃)→8行(期望8) count='共 8 条（全部 24 条）' | f1+f2=101-150m³→8行(期望2)
+[CAUGHT ] M02 价格升序变降序 -> V12 必红 | reference/app.js | 1 条 FAIL: [FAIL] [AC2] V12 F02 排序 首行=最小/最大价格 | price_asc首行=97.78(期望8.00) price_desc首行=97.78(期望97.78)
+[CAUGHT ] M03 每页 8 -> 12 -> V15/V20 必红 | reference/app.js | 1 条 FAIL: [FAIL] [AC2] V15 F05 分页 第1页8行→第2页8行 | p1=第 1/2 页 rows=12 → p2=第 2/2 页 rows=12
+[CAUGHT ] M04 下架不禁选 -> V16 必红 | reference/app.js | 1 条 FAIL: [FAIL] [AC2] V16 F06 下架禁选 按钮 disabled 且已停售 | soldout_rows=[['CC-7-104', False, '已停售']]
+[CAUGHT ] M05 手机号 11 位 -> 10 位 -> V17 必红 | reference/app.js | 2 条 FAIL: [FAIL] [AC2] V17 F07 表单校验 10 位手机号被拒 | formErr='' receipt_hidden=False
+[CAUGHT ] M06 改一个编号 -> V02/V31 必红 | data.json | 1 条 FAIL: [FAIL] [AC4] V31 sha256 与盘上文件逐位一致 | 不一致=['data.json']
+MUTATION 抓到 6/6（每条 CAUGHT = 故意改坏后 verify 正确地变红）

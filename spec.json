@@ -1,0 +1,81 @@
+{
+ "code": "00087",
+ "diff": "hard",
+ "price": 8502,
+ "ref": 10900,
+ "prefix": "CC-7-",
+ "unit": 1,
+ "industry": "冷链物流设备",
+ "company": "冷峰冷链设备有限公司",
+ "company_en": "Lengfeng Cold-chain Equipment Co., Ltd.",
+ "dim1_key": "zone",
+ "dim1_zh": "温区",
+ "dim1_en": "Temperature Zone",
+ "dim1": [
+  [
+   "冷冻(-25℃)",
+   "Frozen (-25C)"
+  ],
+  [
+   "冷藏(0~4℃)",
+   "Chilled (0-4C)"
+  ],
+  [
+   "恒温(15℃)",
+   "Controlled (15C)"
+  ],
+  [
+   "气调",
+   "CA Store"
+  ]
+ ],
+ "dim2_key": "volume",
+ "dim2_zh": "容积",
+ "dim2_en": "Volume",
+ "dim2": [
+  [
+   "5-20m³",
+   "5-20 m3"
+  ],
+  [
+   "21-50m³",
+   "21-50 m3"
+  ],
+  [
+   "51-100m³",
+   "51-100 m3"
+  ],
+  [
+   "101-150m³",
+   "101-150 m3"
+  ],
+  [
+   "151-200m³",
+   "151-200 m3"
+  ]
+ ],
+ "nouns": [
+  [
+   "冷库",
+   "Cold Room"
+  ],
+  [
+   "冷藏箱",
+   "Cooling Container"
+  ],
+  [
+   "组合库",
+   "Modular Store"
+  ]
+ ],
+ "topic": "一家冷链物流设备企业的官网——参数表、温区（4 类：冷冻 -25 / 冷藏 0~4 / 恒温 15 / 气调）与容积（5 档：5~200 m³）筛选、中英双语与询价表单。",
+ "topic_en": "A cold-chain equipment maker website: spec table, temperature zone (frozen/chilled/controlled/CA) and volume (5-200 m3) filters, bilingual UI and an inquiry form.",
+ "keywords": [
+  "冷链物流设备",
+  "冷库",
+  "冷藏箱",
+  "组合库",
+  "温区"
+ ],
+ "pid": "8366"
+}
